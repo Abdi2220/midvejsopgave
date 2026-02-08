@@ -1,0 +1,51 @@
+{
+
+
+  "about": {
+    "text": "Contrary to popular belief, Lorem Ipsum is not simply random text.\nIt has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.\nRichard McClintock, a Latin professor at Hampden-Sydney College in Virginia,\nlooked up one of the more obscure Latin words, consectetur,\nfrom a Lorem Ipsum passage, and going through the cites of the word in classical literature,\ndiscovered the undoubtable source.\nLorem Ipsum comes from sections 1.10.32 and 1.10.33 of 'de Finibus Bonorum et Malorum'.",
+    "image": "/assets/images/logo.png"
+  },
+
+
+    "tours": {
+  "text": "Contrary to popular belief, Lorem Ipsum is not simply random text.\nIt has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.\nRichard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
+
+  "extraText": [
+    "Contrary to popular belief, Lorem Ipsum is not simply random text.\nIt has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.\nRichard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
+
+    
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam voluptatibus vero eos porro perferendis harum? Rem perferendis ipsam, dolorem tenetur id modi ullam quibusdam quis sed. Iure molestias magnam beatae tempora ducimus sit aspernatur, voluptas dolores at dolor atque possimus esse officia assumenda. Dignissimos ullam molestias deleniti illum sapiente? Enim dolore veritatis consectetur deleniti atque vero voluptatum, veniam incidunt dignissimos tempora commodi porro consequatur? Molestias distinctio rerum vero, autem accusamus perferendis debitis necessitatibus unde ex dolorum eum possimus ad, fugit laboriosam corporis deserunt numquam ab omnis quisquam non..",
+
+
+    "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore magni exercitationem alias odio facilis neque aliquam laboriosam, pariatur saepe adipisci rerum sint iste consequuntur necessitatibus dolor architecto natus enim. Perferendis et labore optio doloribus facilis, aliquid quae veniam commodi cupiditate ut ipsam quia. Facilis sint atque est provident ea iste ad, et eius voluptatibus voluptas suscipit."
+  ],
+
+
+  "images": [
+    "/assets/images/square.png",
+    "/assets/images/triangle.png",
+    "/assets/images/round-lamp.png"
+  ]
+  
+},
+  
+  "contact": {
+    "people": [
+      {
+        "id": 1,
+        "name": "Iben Hildelof",
+        "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati, laborum quia error eaque explicabo rerum, aperiam possimus commodi libero iure molestiae incidunt quod praesentium sed nesciunt sapiente itaque accusamus qui veniam perferendis nihil, doloremque distinctio. Quis earum possimus rem ratione expedita sequi voluptatum obcaecati"
+      },
+      {
+        "id": 2,
+        "name": "Danny Marthen",
+        "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati, laborum quia error eaque explicabo rerum, aperiam possimus commodi libero iure molestiae incidunt quod praesentium sed nesciunt sapiente itaque accusamus qui veniam perferendis nihil, doloremque distinctio. Quis earum possimus rem ratione expedita sequi voluptatum obcaecati"
+      },
+      {
+        "id": 3,
+        "name": "Owen Spectrac",
+        "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati, laborum quia error eaque explicabo rerum, aperiam possimus commodi libero iure molestiae incidunt quod praesentium sed nesciunt sapiente itaque accusamus qui veniam perferendis nihil, doloremque distinctio. Quis earum possimus rem ratione expedita sequi voluptatum obcaecati"
+      }
+    ]
+  }
+}
